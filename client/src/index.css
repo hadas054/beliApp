@@ -5,3 +5,19 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   background: #fffafa;
 }
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
